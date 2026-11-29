@@ -1,0 +1,37 @@
+{
+  "label": "GO",
+  "call": "Option B: branch networks and franchises as the one segment for 90 days, confirmed by demo data by 6 Dec. Prepaid offer (EUR 4k setup plus EUR 18k annual, or a EUR 6k credited pilot), price on the site, non-founder owns onboarding from customer 4.",
+  "recommended": "B",
+  "why": [
+    { "point": "Proof is the bottleneck: one testimonial and invented brands push buyers to compare with Canva.", "seat": "Hormozi", "framework": "Value Equation" },
+    { "point": "Staying broad is the slowest decision; picking a segment and price is a two-way door.", "seat": "Bezos", "framework": "Type 1 and Type 2 decisions" },
+    { "point": "EUR 22k in 30 days pays for the next customer; EUR 1,500 a month makes the founders pay.", "seat": "Buffett", "framework": "30-day cash (Hormozi's math)" },
+    { "point": "C loses even at full strength: no self-serve onboarding exists yet.", "seat": "Gary V", "framework": "79/21" },
+    { "point": "Founder hours are the capacity limit; hand off onboarding at customer 4.", "seat": "Martell", "framework": "Replacement Ladder" }
+  ],
+  "minority": { "seat": "Graham", "quote": "A signature only shows that someone bought. It doesn't show that anyone wants the product.", "would_have_to_be_true": "Franchise HQs buy by committee over 6 to 9 months, or pilot locations stop publishing after month one." },
+  "next_steps": [
+    { "when": "By 6 Dec 2026", "action": "Tag demo data by segment, write the cash sheet, name the onboarding owner for customer 4." },
+    { "when": "By 15 Dec 2026", "action": "Price page live, Sothys rollout filmed, first LinkedIn pieces out." },
+    { "when": "Next 6 weeks", "action": "25 founder calls to franchise marketing leads with the paid pilot, plus 10 agency calls." }
+  ],
+  "kill_criteria": "Fewer than 3 paid pilots from 25 calls, median close over 90 days, fewer than 2 of 3 pilots publishing weekly by day 30, or 30-day cash under 2x (CAC + COGS).",
+  "conditions": ["Segment locked from demo data by 6 Dec 2026", "Price page by 15 Dec 2026", "Guarantee only after a non-founder onboarding, capped at 30 days", "Founder hours per onboarding under 5 by 28 Feb 2027", "Runway below 9 months stops new fixed costs", "Agent layer at 20% of effort or less"],
+  "fights": [
+    { "crux": "Which segment?", "story": "Graham and Gary V argued agencies at full strength; every seat ended at agencies as a channel. Branch networks by default, confirmed by data, with 10 agency calls as a test." },
+    { "crux": "Who onboards, and when?", "story": "Martell and Wickman wanted a handoff before outbound, Graham at customer 10, Buffett no hire before fees pay. Settled at customer 4 with a current team member." },
+    { "crux": "What goes on the site?", "story": "Bezos, Gary V and Graham wanted a monthly price; Hormozi and Buffett won on 30-day cash and Bezos moved." }
+  ],
+  "amendments": [
+    { "seat": "Bezos", "amendment": "Only converted annual contracts count; non-founder onboarding by 28 Feb 2027.", "adopted": true, "reason": "No objection." },
+    { "seat": "Graham", "amendment": "Usage kill criterion: 2 of 3 pilots publishing weekly by day 30.", "adopted": true, "reason": "Measures demand, not signatures." },
+    { "seat": "Hormozi", "amendment": "30-day cash at least 2x (CAC + COGS); raise price above 80% close rate.", "adopted": true, "reason": "No objection." },
+    { "seat": "Gary V", "amendment": "No paid media until organic over-index, then EUR 500 a month.", "adopted": true, "reason": "Small, capped spend." },
+    { "seat": "Martell", "amendment": "Onboarding #4 under 3 founder hours, template in 14 days.", "adopted": true, "reason": "Gives the owner a number." },
+    { "seat": "Wickman", "amendment": "Founder hours on the weekly Scorecard, under 5 by 28 Feb 2027.", "adopted": true, "reason": "No objection." },
+    { "seat": "Buffett", "amendment": "Runway below 9 months stops new fixed costs; cash check 28 Feb 2027.", "adopted": true, "reason": "Gives the floor a consequence." }
+  ],
+  "cheapest_test": "25 founder calls to franchise marketing leads in 6 weeks with the paid pilot; at least 3 paid pilots and more than the agency calls produce.",
+  "revisit": "28 Feb and 31 Mar 2027 with real MRR, burn, close rate, days to close, founder hours per onboarding and customers by segment.",
+  "override_note": "Round 1 was unanimous for B, so Round 2 forced agencies, option C and the price model at full strength."
+}

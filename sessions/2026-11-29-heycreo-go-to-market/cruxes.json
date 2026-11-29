@@ -1,0 +1,27 @@
+{
+  "cruxes": [
+    {
+      "question": "First segment: franchise networks or agencies?",
+      "sides": [
+        { "position": "Franchise: the Sothys fire", "seats": ["Graham", "Hormozi", "Gary V", "Buffett"] },
+        { "position": "Agencies: one sale, many brands", "seats": [] }
+      ]
+    },
+    {
+      "question": "Is the agentic layer a distraction or the reason to buy?",
+      "sides": [
+        { "position": "Distraction for now", "seats": ["Buffett", "Graham", "Hormozi"] },
+        { "position": "Keep it as content and the 21%", "seats": ["Gary V"] }
+      ]
+    },
+    {
+      "question": "Charge for onboarding or sell cheap at first?",
+      "sides": [
+        { "position": "Paid setup fee with guarantee", "seats": ["Hormozi"] },
+        { "position": "Sell cheap, get users", "seats": ["Graham"] }
+      ]
+    }
+  ],
+  "unanimous": true,
+  "note": "Everyone picked franchise networks at 8/10, so Round 2 has to test agencies and the agentic bet at full strength."
+}

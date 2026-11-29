@@ -1,0 +1,4 @@
+# Roast Room
+.env
+node_modules/
+build/

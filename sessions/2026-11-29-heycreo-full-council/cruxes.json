@@ -1,0 +1,27 @@
+{
+  "cruxes": [
+    {
+      "question": "Which segment: branch networks now, or whatever closes fastest in the data?",
+      "sides": [
+        { "position": "Pick from demo data first", "seats": ["Bezos", "Graham"] },
+        { "position": "Branch networks now", "seats": ["Hormozi", "Gary V", "Buffett", "Wickman", "Martell"] }
+      ]
+    },
+    {
+      "question": "Onboarding: hand off before outbound, or keep doing it by hand?",
+      "sides": [
+        { "position": "Non-founder owns it first", "seats": ["Martell", "Wickman"] },
+        { "position": "Founders by hand, write it down", "seats": ["Graham"] }
+      ]
+    },
+    {
+      "question": "Annual upfront package or public monthly price?",
+      "sides": [
+        { "position": "EUR 4k setup + EUR 18k upfront", "seats": ["Hormozi", "Buffett"] },
+        { "position": "Publish from EUR X per month", "seats": ["Bezos", "Graham"] }
+      ]
+    }
+  ],
+  "unanimous": true,
+  "note": "All seven picked B, so Round 2 tests the data, the onboarding bottleneck, the price model, and the case for C."
+}

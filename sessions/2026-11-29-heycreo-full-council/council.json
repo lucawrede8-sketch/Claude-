@@ -1,0 +1,22 @@
+{
+  "title": "Roast heycreo.io (full council)",
+  "decision": "How heycreo should win customers over the next 12 months.",
+  "brief": "Hamburg SaaS that turns a brand into a checkable rule set and lets anyone in a company produce on-brand social, video and print, with agents, MCP and Teams. Demo-only sales, no public pricing, four segments on one page, one named testimonial.",
+  "mode": "full",
+  "options": [
+    {"id": "A", "label": "Keep course: demo-led, broad, no pricing"},
+    {"id": "B", "label": "Beachhead: branch networks, public price"},
+    {"id": "C", "label": "Product-led: self-serve plus agentic hook"}
+  ],
+  "assumptions": ["Under 20 paying customers (assumed)", "Under EUR 30k MRR (assumed)", "Team of 3 to 8, founder-led sales (assumed)", "12 to 18 months runway (assumed)"],
+  "weights": {
+    "graham": {"weight": 3, "reason": "Who actually wants this is the core question"},
+    "hormozi": {"weight": 3, "reason": "Offer, pricing and sales motion are the decision"},
+    "bezos": {"weight": 2, "reason": "Which bet and how reversible"},
+    "garyvee": {"weight": 2, "reason": "How heycreo gets found"},
+    "martell": {"weight": 2, "reason": "Founder time in sales and onboarding"},
+    "wickman": {"weight": 2, "reason": "Can delivery run without the founders"},
+    "buffett": {"weight": 2, "reason": "Runway and cost of a long sales cycle"}
+  },
+  "seats": ["bezos", "graham", "hormozi", "garyvee", "martell", "wickman", "buffett"]
+}
