@@ -1,0 +1,27 @@
+{
+  "label": "GO",
+  "call": "Option B: franchise and branch networks as the one segment, a starting price on the site by 15 December, paid setup credited against an annual contract. Agentic layer is marketing, agencies come later as a channel.",
+  "recommended": "B",
+  "why": [
+    { "point": "Proof is the bottleneck: one testimonial and invented showcase brands.", "seat": "Hormozi", "framework": "Value Equation" },
+    { "point": "Four segments means four pitches and no measurable CAC; Sothys is the only fire.", "seat": "Graham", "framework": "Small intense fire" },
+    { "point": "Self-serve puts heycreo in a commodity fight with Canva; branch networks have switching costs.", "seat": "Buffett", "framework": "Franchise versus commodity" },
+    { "point": "The agentic layer is a reason to post, not a reason to buy.", "seat": "Gary V", "framework": "79/21" }
+  ],
+  "minority": { "seat": "Graham", "quote": "With one testimonial, the bottleneck is proof that people want this. It isn't 30-day cash.", "would_have_to_be_true": "Franchise sales cycles run past 90 days while agencies decide in weeks." },
+  "next_steps": [
+    { "when": "This week", "action": "Call Sothys, film the rollout, put a starting price and paid setup on the site." },
+    { "when": "By 31 Dec 2026", "action": "20 franchise HQs by hand, agencies as a side test, 3 LinkedIn posts a day." },
+    { "when": "31 Mar 2027", "action": "Check the conditions with the council." }
+  ],
+  "kill_criteria": "Fewer than 3 paid branch-network customers within 120 days of the published price, or median cycle over 90 days.",
+  "conditions": ["Runway sheet by 15 Dec 2026, at least 9 months", "Starting price on the site by 15 Dec 2026", "3 paid branch-network customers by 31 Mar 2027", "No customer or agency above 25% of MRR"],
+  "fights": [
+    { "crux": "Franchise or agencies first?", "story": "Graham argued agencies at full strength; Hormozi moved them to a second channel; Buffett and Gary V held franchise because the site positions heycreo against agencies." },
+    { "crux": "Paid setup or cheap at first?", "story": "Hormozi, Buffett and Gary V for EUR 3,000; Graham for EUR 0 on the first 10. Chair adopted the fee credited against an annual contract." }
+  ],
+  "amendments": [],
+  "cheapest_test": "20 personal contacts with franchise HQs in December; fewer than 3 second meetings means rethink the segment.",
+  "revisit": "Early April 2027, with real MRR, burn, close rate, cycle length and customers by segment.",
+  "override_note": "Round 1 was unanimous, so Round 2 forced the agency and agentic cases. Round 3 skipped in quick mode."
+}
